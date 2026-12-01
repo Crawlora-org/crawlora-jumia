@@ -4,7 +4,7 @@ Gem::Specification.new do |spec|
   spec.name = "crawlora-jumia"
   spec.version = Crawlora::Jumia::VERSION
   spec.summary = "Jumia API client for Crawlora (8 endpoints)"
-  spec.description = "Ruby client for Crawlora's hosted Jumia API. Covers country and category discovery, product search, and product details across 8 endpoints."
+  spec.description = "Ruby client for Crawlora's hosted Jumia API. Access country and category discovery, product search, and product details. Requires a Crawlora API key."
   spec.authors = ["Crawlora"]
   spec.license = "MIT"
   spec.required_ruby_version = ">= 2.6"

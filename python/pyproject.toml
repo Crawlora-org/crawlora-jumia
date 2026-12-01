@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "crawlora-jumia"
 version = "0.1.0"
-description = "Crawlora Jumia API client with 8 endpoints for country and category discovery, product search, and product details"
+description = "Python client for Crawlora's hosted Jumia API. Access country and category discovery, product search, and product details."
 readme = "README.md"
 keywords = ["crawlora", "api-client", "sdk", "web-scraping", "scraping-api", "jumia", "jumia-api", "jumia-scraper", "jumia-data", "jumia-country-category-discovery", "jumia-product-search", "jumia-product-details"]
 requires-python = ">=3.10"

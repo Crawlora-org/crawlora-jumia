@@ -2,6 +2,8 @@
 
 This Ruby gem calls Crawlora's hosted Jumia API at `https://api.crawlora.net/api/v1`. It exposes 8 endpoints covering country and category discovery, product search, and product details; it does not call or scrape Jumia directly. Requests require your Crawlora API key and use your account's service plan.
 
+[Try in Playground](https://crawlora.net/playground?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=jumia-ruby-playground) · [Sign up](https://crawlora.net/signup?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=jumia-ruby-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=jumia-ruby-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=jumia-ruby-pricing)
+
 ## Install
 
 ```ruby
